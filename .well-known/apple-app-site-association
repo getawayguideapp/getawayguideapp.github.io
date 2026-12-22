@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "7B8A9KN84N.com.taylormoore.getawayguide",
+        "appIDs": ["7B8A9KN84N.com.taylormoore.getawayguide"],
+        "paths": ["/s/*"],
+        "components": [
+          { "/": "/s/*", "comment": "Share codes: lists, flower patches, and flower routes" }
+        ]
+      }
+    ]
+  }
+}
