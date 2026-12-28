@@ -5,20 +5,20 @@
 </head><body>
 <div id="share" hidden>
 <h1>A share code from a friend</h1>
-<p>It's a list, a flower patch, or a flower route from Getaway Guide. Open it in the app to see what's in it.</p>
+<p>It’s a list, a flower patch, or a flower route from Getaway Guide. Open it in the app to see what’s in it.</p>
 <a class="open" id="open" href="getawayguide://">Open in Getaway Guide</a>
-<p>If the button doesn't open the app, copy this code and paste it into Getaway Guide under More, Your island, Share codes.</p>
+<p>If the button doesn’t open the app, copy this code and paste it into Getaway Guide under More, Your island, Share your island.</p>
 <p class="code" id="code"></p>
 </div>
 <div id="missing">
 <h1>Getaway Guide</h1>
-<p>We couldn't find that page. You can go to the <a href="/">Getaway Guide home page</a>.</p>
+<p>We couldn’t find that page. You can go to the <a href="/">Getaway Guide home page</a>.</p>
 </div>
 <script>
 // A share link is /s/<code>. The page shows the code and the app's own
 // link for it; nothing is sent anywhere.
 (function () {
-  var m = /^\/s\/((?:GGP1|GGR1|GG1)\.[A-Za-z0-9_-]+)\/?$/.exec(location.pathname);
+  var m = /^\/s\/((?:GGP2|GGP1|GGR1|GG2|GG1)\.[A-Za-z0-9_-]+)\/?$/.exec(location.pathname);
   if (!m) return;
   document.getElementById('missing').hidden = true;
   document.getElementById('share').hidden = false;
